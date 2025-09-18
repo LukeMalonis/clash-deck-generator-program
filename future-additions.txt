@@ -1,0 +1,1 @@
+Connect to Royale.api to automatically get randomized meta decks
