@@ -16,8 +16,7 @@ build/
 dist/
 *.spec
 
-# Compiled executable
-#*.exe
+
 
 # Asset files (KEEP these, so don't add an Assets/ line)
 # !Assets/
