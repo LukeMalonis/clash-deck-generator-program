@@ -1,0 +1,23 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyCharm IDE
+.idea/
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+
+# Build and release files
+build/
+dist/
+*.spec
+
+# Compiled executable
+*.exe
+
+# Asset files (KEEP these, so don't add an Assets/ line)
+# !Assets/
